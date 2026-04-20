@@ -1,0 +1,30 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc:*)",
+      "Bash(PGPASSWORD=000 psql:*)",
+      "Bash(where psql:*)",
+      "Read(//c/Program Files/PostgreSQL/**)",
+      "Bash(PGPASSWORD=000 /c/Program Files/PostgreSQL/16/bin/psql.exe:*)",
+      "Bash(node server.js)",
+      "Bash(npm run:*)",
+      "Bash(pkill -f \"node server.js\")",
+      "Bash(pkill -f \"vite\")",
+      "Bash(netstat -ano)",
+      "Bash(taskkill /PID 19188 /F)",
+      "Bash(taskkill /PID 5900 /F)",
+      "Bash(taskkill /PID 18688 /F)",
+      "Bash(cmd //c \"taskkill /PID 19188 /F\")",
+      "Bash(cmd //c \"taskkill /PID 5900 /F\")",
+      "Bash(cmd //c \"taskkill /PID 18688 /F\")",
+      "Bash(cmd //c \"taskkill /F /IM node.exe\")",
+      "Bash(cp -r /c/Users/Бекназар/student-freelance-marketplace/frontend/src /c/Users/Бекназар/ISC-2/frontend/src)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/package.json /c/Users/Бекназар/ISC-2/frontend/)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/tsconfig*.json /c/Users/Бекназар/ISC-2/frontend/)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/vite.config.ts /c/Users/Бекназар/ISC-2/frontend/)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/index.html /c/Users/Бекназар/ISC-2/frontend/)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/postcss.config.js /c/Users/Бекназар/ISC-2/frontend/)",
+      "Bash(cp /c/Users/Бекназар/student-freelance-marketplace/frontend/tailwind.config.js /c/Users/Бекназар/ISC-2/frontend/)"
+    ]
+  }
+}
